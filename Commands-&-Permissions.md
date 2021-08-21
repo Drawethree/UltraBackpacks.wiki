@@ -1,0 +1,13 @@
+***
+# Commands
+
+_[] - Required argument_
+_{} - Optional argument_
+
+* **/sellall** - Sells the whole inventory and backpack contents. Has configurable cooldown in config.yml
+
+***
+
+# Permissions
+_Note: There are no more permissions yet. I can add any permission on request._
+* **ultrabackpacks.user** - Player permission to receive backpack on join.
