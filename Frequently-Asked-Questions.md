@@ -20,7 +20,7 @@ Please check if you have **helper** and **Vault** dependencies installed.
 
 ***
 ## Q: Is the plugin compatible with UltraPrisonCore ?
-Yes of course! This plugin is fully compatible with UltraPrisonCore. This plugin will **suspend** UltraPrisonCore's Auto-Sell system and use its own so please keep that in mind.
+Yes of course! This plugin is fully compatible with UltraPrisonCore. This plugin will **suspend** UltraPrisonCore's Auto-Sell system and use its own so please keep that in mind. You need to have at least **1.5.3** version of UltraPrisonCore.
 
 ***
 ## Q: Can you add a new custom enchant ?
