@@ -11,5 +11,5 @@ _{} - Optional argument_
 
 # Permissions
 _Note: There are no more permissions yet. I can add any permission on request._
-* **ultrabackpacks.user** - Player permission to receive backpack on join.
+* **ultrabackpacks.player** - Player permission to receive backpack on join.
 * **ultrabackpacks.admin** - Admin permission to manage the plugin.
