@@ -1,4 +1,5 @@
 ```yaml
+debug-mode: false
 backpack-slot: 8
 backpack-item: CHEST
 backpack-name: "&eBackpack &7(Click)"
