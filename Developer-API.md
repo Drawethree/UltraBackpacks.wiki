@@ -1,7 +1,7 @@
 # API
 [![API VERSION](https://jitpack.io/v/Drawethree/UltraBackpacksAPI.svg)](https://jitpack.io/#Drawethree/UltraBackpacksAPI)
 
-
+Replace the **VERSION** with current latest release.
 ***
 
 ## Maven
@@ -30,6 +30,6 @@
 	}
 
 	dependencies {
-	        implementation 'com.github.Drawethree:UltraBackpacksAPI:Tag'
+	        implementation 'com.github.Drawethree:UltraBackpacksAPI:VERSION'
 	}
 ```
