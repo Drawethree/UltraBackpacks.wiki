@@ -2,51 +2,32 @@
 
 ***
 
-```java
-public class UltraBackpacksAPI {
+## Maven
+```xml
+	<repositories>
+		<repository>
+		    <id>jitpack.io</id>
+		    <url>https://jitpack.io</url>
+		</repository>
+	</repositories>
 
-	private UltraBackpacksAPI() {
-		throw new UnsupportedOperationException("Cannot instantiate UltraBackpacksAPI!");
+	<dependency>
+	    <groupId>com.github.Drawethree</groupId>
+	    <artifactId>UltraBackpacksAPI</artifactId>
+	    <version>VERSION</version>
+	</dependency>
+```
+## Gradle
+```gradle
+
+	allprojects {
+		repositories {
+			...
+			maven { url 'https://jitpack.io' }
+		}
 	}
 
-	/**
-	 * Returns true if player has backpack in his inventory
-	 *
-	 * @param player Player
-	 * @return true if player has backpack in his inventory
-	 */
-	public static boolean hasBackpack(Player player) {
-		return BackendAPI.getImplementation().hasBackpack(player);
+	dependencies {
+	        implementation 'com.github.Drawethree:UltraBackpacksAPI:Tag'
 	}
-
-	/**
-	 * Get player BackpackData
-	 *
-	 * @param player Player
-	 * @return BackpackData.class
-	 */
-	public static IBackpackData getBackpackData(Player player) {
-		return BackendAPI.getImplementation().getBackpackData(player);
-	}
-
-	/**
-	 * Sells the contents of player backpack.
-	 *
-	 * @param player  Player
-	 * @param sellAll If true, sells whole backpack. If false, sells only x amount of items based on AutoSell backpack enchant.
-	 */
-	public static void sellBackpack(Player player, boolean sellAll) {
-		BackendAPI.getImplementation().sellBackpack(player, sellAll);
-	}
-
-	/**
-	 * Handles the specified broken blocks and tries to add them into backpack
-	 *
-	 * @param player Player
-	 * @param blocks List of blocks that were broken and should be added to backpack
-	 */
-	public static void handleBlocksBroken(Player player, List<Block> blocks) {
-		BackendAPI.getImplementation().handleBlocksBroken(player, blocks);
-	}
-}
 ```
