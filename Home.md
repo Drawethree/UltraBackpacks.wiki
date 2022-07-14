@@ -11,6 +11,9 @@
 * [Features](https://github.com/Drawethree/UltraBackpacks/wiki/Features)
 * [Setup](https://github.com/Drawethree/UltraBackpacks/wiki/Setup)
 * [Commands & Permissions](https://github.com/Drawethree/UltraBackpacks/wiki/Commands-&-Permissions)
+* [Placeholders](https://github.com/Drawethree/UltraBackpacks/wiki/Placeholders)
+
+
 ### Default Files
 * [_config.yml_](https://github.com/Drawethree/UltraBackpacks/wiki/config.yml)
 
