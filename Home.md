@@ -20,7 +20,7 @@
 ### Support
 * [FAQ](https://github.com/Drawethree/UltraBackpacks/wiki/Frequently-Asked-Questions)
 ### For Developers
-* [Developer API](https://github.com/Drawethree/UltraBackpacks/wiki/Developer-API)
+* [Developer API](https://github.com/Drawethree/UltraBackpacksAPI)
 
 # Screenshots
 ![Image1](https://imgur.com/VeSq3Ok.png)
