@@ -275,6 +275,7 @@ enchant_gui_upgrade:
       - "&7Add %levels% levels of this enchantment to this item."
       - "&7Price: &a$%price%"
 messages:
+  no_permission: "&cYou do not have permission to do that."
   autosell_on: "&7You have turned &aon &7autosell"
   autosell_off: "&7You have turned &coff &7autosell"
   autosell_msg_on: "&7You have turned &aon &7autosell messages"
@@ -287,5 +288,6 @@ messages:
   sell_cooldown: "&cPlease wait &e%time% second(s) &cto use &e/sellall &cagain."
   backpack_empty: "&cYou have no items in your backpack!"
   backpack_empty_done: "&fYou have moved items from your backpack to your inventory!"
+  backpack_received: "&aYou have received backpack!"
   sell_all_no_items: "&cYou have no items to sell."
 ```
