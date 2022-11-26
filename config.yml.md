@@ -289,5 +289,6 @@ messages:
   backpack_empty: "&cYou have no items in your backpack!"
   backpack_empty_done: "&fYou have moved items from your backpack to your inventory!"
   backpack_received: "&aYou have received backpack!"
+  backpack_removed: "&cYour backpack was removed!"
   sell_all_no_items: "&cYou have no items to sell."
 ```
