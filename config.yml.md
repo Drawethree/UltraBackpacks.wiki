@@ -2,6 +2,8 @@
 debug-mode: false
 backpack-slot: 8
 backpack-item: CHEST
+#If you would like to use Base64 custom player skulls, just uncomment this line an change the Material in backpack-item to PLAYER_HEAD
+#backpack-item-base64: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2YzY2E0ZjdjOTJkZGUzYTc3ZWM1MTBhNzRiYThjMmU4ZDBlYzdiODBmMGUzNDhjYzZkZGRkNmI0NThiZCJ9fX0=
 backpack-name: "&eBackpack &7(Click)"
 backpack-lore:
   - " "
