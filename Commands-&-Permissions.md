@@ -12,5 +12,8 @@ _{} - Optional argument_
 
 # Permissions
 _Note: There are no more permissions yet. I can add any permission on request._
-* **ultrabackpacks.player** - Player permission to receive backpack on join.
-* **ultrabackpacks.admin** - Admin permission to manage the plugin.
+* **ultrabackpacks.sellall** - Permission to use /sellall command or do sell all via Backpack GUI.
+* **ultrabackpacks.admin.reload** - Admin permission to reload the plugin.
+* **ultrabackpacks.admin.give** - Admin permission to give backpacks.
+* **ultrabackpacks.admin.remove** - Admin permission to remove backpacks.
+* **ultrabackpacks.use** - Player permission to use a backpack
